@@ -137,3 +137,10 @@ app.get("/health", (req, res) => {
     status: "ok"
   });
 });
+
+// Application version endpoint
+app.get("/version", (req, res) => {
+  res.status(200).json({
+    version: "1.0.1"
+  });
+});
